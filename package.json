@@ -1,0 +1,8 @@
+{
+  "name": "gps-has-no-idea-20261207",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  }
+}
